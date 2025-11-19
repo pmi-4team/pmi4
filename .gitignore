@@ -30,3 +30,5 @@ venv/
 .DS_Store
 Thumbs.db
 core/json/user_structured.json
+
+*.json
